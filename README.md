@@ -1,6 +1,6 @@
 <h1 align="center">Paras Sharma</h1>
 <p align="center">
-  19-year-old student learning iOS development, relearning Python and web
+  19-year-old student, learning iOS development and relearning Python and web
 </p>
 
 <p align="center">
@@ -31,17 +31,14 @@ A wellbeing PWA for journaling, pomodoro sessions, and goal tracking, with a uni
 
 **Languages**
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" />
   <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" />
   <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=FFD43B" />
-  <img src="https://img.shields.io/badge/Swift-161B22?style=flat-square&logo=swift&logoColor=F05138" />
   <img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC" />
 </p>
 
 **Frontend**
 <p>
   <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=BD34FE" />
   <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" />
   <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=33A9DC" />
 </p>
