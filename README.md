@@ -1,6 +1,6 @@
 <h1 align="center">Paras Sharma</h1>
 <p align="center">
-  19-year-old student learning to build real software systems
+  19-year-old student — learning iOS development, relearning Python and web
 </p>
 
 <p align="center">
@@ -19,14 +19,11 @@
 
 ## Building
 
-**[ChatLume](https://chatlume.parassharma.in)**
+**[ChatLume](https://chatlume.app)**
 A free, open source viewer for exported WhatsApp and Instagram chats. Runs entirely in the browser; nothing is uploaded anywhere.
 
 **[Zarya](https://tryzarya.app)**
 A wellbeing PWA for journaling, pomodoro sessions, and goal tracking, with a unique witness feature.
-
-**[VOID.EXE](https://voidexe.site)**
-A four dollar game about investigating a Linux terminal.
 
 ---
 
@@ -37,6 +34,7 @@ A four dollar game about investigating a Linux terminal.
   <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" />
   <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" />
   <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=FFD43B" />
+  <img src="https://img.shields.io/badge/Swift-161B22?style=flat-square&logo=swift&logoColor=F05138" />
   <img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC" />
 </p>
 
@@ -53,6 +51,12 @@ A four dollar game about investigating a Linux terminal.
   <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=node.js&logoColor=5FA04E" />
   <img src="https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=E8E8E8" />
   <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=4DB33D" />
+</p>
+
+**iOS Development**
+<p>
+  <img src="https://img.shields.io/badge/Xcode-161B22?style=flat-square&logo=xcode&logoColor=147EFB" />
+  <img src="https://img.shields.io/badge/Swift-161B22?style=flat-square&logo=swift&logoColor=F05138" />
 </p>
 
 **Infrastructure**
@@ -77,7 +81,7 @@ A four dollar game about investigating a Linux terminal.
     &nbsp;·&nbsp;
     <a href="https://tryzarya.app">tryzarya.app</a>
     &nbsp;·&nbsp;
-    <a href="https://voidexe.site">voidexe.site</a>
+    <a href="https://chatlume.app">chatlume.app</a>
   </sub>
 </p>
 
