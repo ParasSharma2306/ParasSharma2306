@@ -1,6 +1,6 @@
 <h1 align="center">Paras Sharma</h1>
 <p align="center">
-  19-year-old student — learning iOS development, relearning Python and web
+  19-year-old student learning iOS development, relearning Python and web
 </p>
 
 <p align="center">
